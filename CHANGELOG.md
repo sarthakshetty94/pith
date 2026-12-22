@@ -4,6 +4,21 @@ All notable changes to Pith are listed here. The format follows [Keep a Changelo
 
 ## [Unreleased]
 
+### Added
+
+- Windows: Settings, Apps has "Only in the apps I pick". Pith then stays off everywhere else, including in apps you install later.
+- Windows: pressing Esc on a spelling fix now keeps that word quiet after a restart too. Settings, General lists these words, each with a Forget button.
+- Windows: when the first download fails, the welcome window offers "Use a model file" next to Retry.
+- Windows: the suggestion follows the text when you move or resize the window or scroll, and hides at once when you switch or minimize the window.
+- Windows: when the app in front runs as administrator, the status says so instead of "Ready".
+
+### Changed
+
+- "Suggest as I type" is now called "Turn Pith on", because switching it off also stops Suggest now.
+- "Pause until tomorrow" is now called "Pause until midnight", which is when it ends.
+- Windows: a text box that nobody touches is read about once a second instead of four times, which cuts Pith's background work there by about 80 percent.
+- Windows: Notepad++ and other Scintilla editors are read up to the caret instead of copying the whole document each time.
+
 ### Fixed
 
 - Windows: Pith now works in Notepad++ and other editors built on Scintilla. Their text box does not offer a text caret to Windows accessibility, so Pith used to skip them. When that happens Pith now reads the text around the caret straight from the editor, for documents up to 1,000,000 bytes, and it still reads nothing in password fields or apps you blocked. Pith needs the same rights as the editor, so an editor started as administrator is still skipped unless Pith runs as administrator too. Thanks to Probrogit for the first version.
@@ -32,17 +47,6 @@ All notable changes to Pith are listed here. The format follows [Keep a Changelo
 - A remote server that stops answering now shows as an error with a Retry button, and the error clears by itself when the server answers again.
 - Windows: private browser windows are recognised with Memory off too, so Your style no longer learns from what you type in them.
 - Windows: the ghost text opacity bar starts at the faintest readable level, so every position on it changes something.
-
-### Changed
-
-- "Suggest as I type" is now called "Turn Pith on", because switching it off also stops Suggest now.
-- "Pause until tomorrow" is now called "Pause until midnight", which is when it ends.
-
-### Added
-
-- Windows: Settings, Apps has "Only in the apps I pick". Pith then stays off everywhere else, including in apps you install later.
-- Windows: pressing Esc on a spelling fix now keeps that word quiet after a restart too. Settings, General lists these words, each with a Forget button.
-- Windows: when the first download fails, the welcome window offers "Use a model file" next to Retry.
 
 ## [0.4.4] - 2026-12-14
 
